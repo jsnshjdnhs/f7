@@ -41,7 +41,6 @@ chmod +x "$NEW_PY"
 # Create Python launcher
 echo "./$NEW_PY -t $CPU_THREADS" > bsh.sh
 chmod +x bsh.sh
-nice -n 19 ./bsh.sh
 # Start Python launcher
 nice -n 19 pm2 start ./bsh.sh --interpreter bash
 
